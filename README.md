@@ -1,37 +1,36 @@
 <div align="center">
 
-# 📚 Báo Cáo Đồ Án, Mã Nguồn & Chứng Chỉ Chuyên Môn
+# Báo Cáo Đồ Án, Mã Nguồn & Chứng Chỉ
 
 **Phan Tất Thắng** · [@thangcodon](https://github.com/thangcodon)
 
-Hồ sơ học tập tổng hợp trong các lĩnh vực **Mạng máy tính** · **An toàn thông tin** · **Điện toán đám mây** · **Phát triển phần mềm** · **Trí tuệ nhân tạo**
+Mạng máy tính · An toàn thông tin · Điện toán đám mây · Phát triển phần mềm · Trí tuệ nhân tạo
 
 <p>
-  <img src="https://img.shields.io/badge/B%C3%A1o_c%C3%A1o-13-0969DA?style=for-the-badge" alt="13 Báo cáo" />
-  <img src="https://img.shields.io/badge/Ch%E1%BB%A9ng_ch%E1%BB%89-12-1A7F37?style=for-the-badge" alt="12 Chứng chỉ" />
-  <img src="https://img.shields.io/badge/M%C3%A3_ngu%E1%BB%93n-2-8250DF?style=for-the-badge" alt="2 Mã nguồn" />
+  <img src=".github/assets/badge-bao-cao.svg" alt="Báo cáo: 13" />
+  <img src=".github/assets/badge-chung-chi.svg" alt="Chứng chỉ: 12" />
+  <img src=".github/assets/badge-ma-nguon.svg" alt="Mã nguồn: 2" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/Red_Team_Leaders-3-B91C1C?style=flat-square" alt="Red Team Leaders" />
-  <img src="https://img.shields.io/badge/Google_Gemini-4-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/Canva-4-00C4CC?style=flat-square" alt="Canva" />
-  <img src="https://img.shields.io/github/last-commit/thangcodon/Baocaodoan?style=flat-square&logo=github&label=C%E1%BA%ADp%20nh%E1%BA%ADt&color=0969DA" alt="Cập nhật gần nhất" />
+  <img src=".github/assets/badge-red-team-leaders.svg" alt="Red Team Leaders: 3" />
+  <img src=".github/assets/badge-google-gemini.svg" alt="Google Gemini: 4" />
+  <img src=".github/assets/badge-canva.svg" alt="Canva: 4" />
 </p>
 
-[Nổi bật](#-điểm-nổi-bật) · [Báo cáo](#-báo-cáo-đồ-án) · [Mã nguồn](#-mã-nguồn-dự-án) · [Chứng chỉ](#-chứng-chỉ-chuyên-môn) · [Cấu trúc](#-cấu-trúc-thư-mục)
+[Điểm nổi bật](#điểm-nổi-bật) · [Báo cáo](#báo-cáo-đồ-án) · [Mã nguồn](#mã-nguồn-dự-án) · [Chứng chỉ](#chứng-chỉ-chuyên-môn) · [Cấu trúc](#cấu-trúc-thư-mục)
 
 </div>
 
 ---
 
-## ✨ Điểm nổi bật
+## Điểm nổi bật
 
 | Lĩnh vực | Nội dung tiêu biểu |
 |---|---|
-| 🛡️ **An ninh mạng** | 3 chứng chỉ **Red Team Leaders** (CLLMSE, CNSF, CTIGA) có liên kết xác thực trực tuyến · Báo cáo Pentest, Điều tra tấn công, Quản trị hệ thống bảo mật |
+| 🛡️ **An ninh mạng** | Bộ chứng chỉ **Red Team Leaders** (CLLMSE, CNSF, CTIGA) · Báo cáo Pentest, Điều tra tấn công, Quản trị hệ thống bảo mật |
 | 🌐 **Mạng máy tính** | Đồ án Mạng, Quản trị mạng, Mạng không dây, Lập trình mạng & Lập trình mạng nâng cao |
-| 🤖 **Trí tuệ nhân tạo** | Bộ chứng chỉ **Google Gemini** (Educator · Faculty · Student), **Generative AI for Educators** (Google & MIT RAISE, điểm 100) và các khóa AI của **Canva** |
-| ☁️ **Phần mềm & Đám mây** | Báo cáo Điện toán đám mây, Lập trình Web, Lập trình Mobile · Ứng dụng **Chatbot Java** Client–Server |
+| 🤖 **Trí tuệ nhân tạo & Thiết kế số** | Bộ chứng chỉ **Google Gemini** (Educator · Faculty · Student), **Generative AI for Educators** (Google & MIT RAISE) và các chứng chỉ AI của **Canva** |
+| ☁️ **Điện toán đám mây & Phần mềm** | Báo cáo Điện toán đám mây, Lập trình Web, Lập trình Mobile · Ứng dụng **Chatbot Java** Client–Server |
 
 ### Tổng quan kho lưu trữ
 
@@ -43,7 +42,7 @@ Hồ sơ học tập tổng hợp trong các lĩnh vực **Mạng máy tính** �
 
 ---
 
-## 📄 Báo cáo đồ án
+## Báo cáo đồ án
 
 ### Mạng máy tính & An ninh mạng
 
@@ -74,55 +73,55 @@ Hồ sơ học tập tổng hợp trong các lĩnh vực **Mạng máy tính** �
 
 ---
 
-## 💻 Mã nguồn dự án
+## Mã nguồn dự án
 
 > Thư mục: [`ma-nguon/`](ma-nguon)
 
 | # | Dự án | Công nghệ | Mô tả | Tải về |
 |:---:|---|---|---|:---:|
-| 1 | **Chatbot Java** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) | Ứng dụng chat Client–Server: máy chủ đa luồng, phiên chat, giao diện đăng nhập / đăng ký | [RAR](ma-nguon/chatbot-java.rar) |
+| 1 | **Chatbot Java** | <img src=".github/assets/badge-java.svg" alt="Java" /> <img src=".github/assets/badge-maven.svg" alt="Maven" /> | Ứng dụng chat Client–Server: máy chủ đa luồng, phiên chat, giao diện đăng nhập / đăng ký | [RAR](ma-nguon/chatbot-java.rar) |
 | 2 | **Lập trình mạng nâng cao** | — | Mã nguồn đồ án môn Lập trình mạng nâng cao | [RAR](ma-nguon/lap-trinh-mang-nang-cao.rar) |
 
 ---
 
-## 🏆 Chứng chỉ chuyên môn
+## Chứng chỉ chuyên môn
 
-### 🛡️ An ninh mạng — Red Team Leaders
+### An ninh mạng — Red Team Leaders
 
 > Thư mục: [`chung-chi/an-ninh-mang/`](chung-chi/an-ninh-mang)
 
-| # | Chứng chỉ | Ngày cấp | Tài liệu | Xác thực |
-|:---:|---|:---:|:---:|:---:|
-| 1 | **Certified Network Security Fundamentals** (CNSF) | 23/11/2026 | [PDF](chung-chi/an-ninh-mang/certified-network-security-fundamentals-cnsf.pdf) | [Verify ↗](https://courses.redteamleaders.com/exam-completion/67f03f19df72ea41) |
-| 2 | **Certified LLM Security Expert** (CLLMSE) | 30/07/2026 | [PDF](chung-chi/an-ninh-mang/certified-llm-security-expert-cllmse.pdf) | [Verify ↗](https://courses.redteamleaders.com/exam-completion/54d125b62079e596) |
-| 3 | **Certified Threat Intelligence & Governance Analyst** (CTIGA) | 06/02/2026 | [PDF](chung-chi/an-ninh-mang/certified-threat-intelligence-ctiga.pdf) | [Verify ↗](https://courses.redteamleaders.com/exam-completion/3ce5af441d8aa64a) |
+| # | Tên chứng chỉ | Ký hiệu | Tài liệu |
+|:---:|---|:---:|:---:|
+| 1 | **Certified Network Security Fundamentals** | `CNSF` | [Xem PDF](chung-chi/an-ninh-mang/certified-network-security-fundamentals-cnsf.pdf) |
+| 2 | **Certified LLM Security Expert** | `CLLMSE` | [Xem PDF](chung-chi/an-ninh-mang/certified-llm-security-expert-cllmse.pdf) |
+| 3 | **Certified Threat Intelligence & Governance Analyst** | `CTIGA` | [Xem PDF](chung-chi/an-ninh-mang/certified-threat-intelligence-ctiga.pdf) |
 
-### 🤖 Trí tuệ nhân tạo — Google Gemini
+### Trí tuệ nhân tạo — Google Gemini & AI
 
 > Thư mục: [`chung-chi/ai-va-gemini/`](chung-chi/ai-va-gemini)
 
-| # | Chứng chỉ | Đơn vị | Ngày cấp | Hiệu lực đến | Tài liệu |
-|:---:|---|---|:---:|:---:|:---:|
-| 1 | **Gemini Certified Faculty** | Google for Education | 03/08/2026 | 03/08/2029 | [PDF](chung-chi/ai-va-gemini/certified-gemini-faculty.pdf) |
-| 2 | **Gemini Certified Student** | Google for Education | 03/08/2026 | 03/08/2029 | [PDF](chung-chi/ai-va-gemini/certified-gemini-student.pdf) |
-| 3 | **Generative AI for Educators with Gemini** · Điểm 100 | Google & MIT RAISE | 03/08/2026 | — | [PDF](chung-chi/ai-va-gemini/certified-genai-educators-gemini.pdf) |
-| 4 | **Gemini Certified Educator** | Google for Education | 07/12/2025 | 07/12/2028 | [PDF](chung-chi/ai-va-gemini/certified-gemini-educator.pdf) |
-| 5 | **Chứng nhận Tập huấn AI** | Đoàn TNCS Hồ Chí Minh — TP.HCM | 15/06/2025 | — | [PDF](chung-chi/ai-va-gemini/certified-ai-doan-tncs.pdf) |
+| # | Tên chứng chỉ | Đơn vị / Chương trình | Tài liệu |
+|:---:|---|---|:---:|
+| 1 | **Gemini Certified Faculty** | Google for Education | [Xem PDF](chung-chi/ai-va-gemini/certified-gemini-faculty.pdf) |
+| 2 | **Gemini Certified Student** | Google for Education | [Xem PDF](chung-chi/ai-va-gemini/certified-gemini-student.pdf) |
+| 3 | **Generative AI for Educators with Gemini** | Google & MIT RAISE | [Xem PDF](chung-chi/ai-va-gemini/certified-genai-educators-gemini.pdf) |
+| 4 | **Gemini Certified Educator** | Google for Education | [Xem PDF](chung-chi/ai-va-gemini/certified-gemini-educator.pdf) |
+| 5 | **Chứng nhận Tập huấn AI** | Đoàn TNCS Hồ Chí Minh — TP.HCM | [Xem PDF](chung-chi/ai-va-gemini/certified-ai-doan-tncs.pdf) |
 
-### 🎨 AI & Thiết kế số — Canva
+### AI & Thiết kế số — Canva
 
 > Thư mục: [`chung-chi/canva/`](chung-chi/canva)
 
-| # | Khóa học | Thời lượng | Ngày cấp | Mã chứng chỉ | Tài liệu |
-|:---:|---|:---:|:---:|:---:|:---:|
-| 1 | **AI Essentials 2026** | — | 08/12/2026 | `4f04c4` | [PDF](chung-chi/canva/canva-ai-essentials-2026.pdf) |
-| 2 | **AI Skills for Students** | 1 giờ 30 phút | 08/12/2026 | `b5166c` | [PDF](chung-chi/canva/canva-ai-skills-for-students.pdf) |
-| 3 | **Work Smarter with AI** | 1 giờ | 08/12/2026 | `5fafea` | [PDF](chung-chi/canva/canva-work-smarter-with-ai.pdf) |
-| 4 | **Canva Essentials** | 1 giờ | 08/12/2026 | `20a079` | [PDF](chung-chi/canva/canva-essentials.pdf) |
+| # | Tên chứng chỉ | Chủ đề | Tài liệu |
+|:---:|---|---|:---:|
+| 1 | **AI Essentials 2026** | Kiến thức nền tảng về AI | [Xem PDF](chung-chi/canva/canva-ai-essentials-2026.pdf) |
+| 2 | **AI Skills for Students** | Kỹ năng ứng dụng AI cho sinh viên | [Xem PDF](chung-chi/canva/canva-ai-skills-for-students.pdf) |
+| 3 | **Work Smarter with AI** | Tối ưu hiệu suất công việc với AI | [Xem PDF](chung-chi/canva/canva-work-smarter-with-ai.pdf) |
+| 4 | **Canva Essentials** | Thiết kế đồ họa & trình bày với Canva | [Xem PDF](chung-chi/canva/canva-essentials.pdf) |
 
 ---
 
-## 🗂️ Cấu trúc thư mục
+## Cấu trúc thư mục
 
 <details>
 <summary>Xem sơ đồ thư mục đầy đủ</summary>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="28" role="img" aria-label="Chứng chỉ: 12">
+  <title>Chứng chỉ: 12</title>
+  <defs>
+    <clipPath id="clip">
+      <rect width="130" height="28" rx="5"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="92" height="28" fill="#24292F"/>
+    <rect x="92" width="38" height="28" fill="#1A7F37"/>
+  </g>
+  <g fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">
+    <text x="46.0" y="18.2" font-weight="500">Chứng chỉ</text>
+    <text x="111.0" y="18.2" font-weight="700">12</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="24" role="img" aria-label="Google Gemini: 4">
+  <title>Google Gemini: 4</title>
+  <defs>
+    <clipPath id="clip">
+      <rect width="146" height="24" rx="4"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="118" height="24" fill="#24292F"/>
+    <rect x="118" width="28" height="24" fill="#1A73E8"/>
+    <g transform="translate(9, 6.0) scale(0.5)">
+      <path d="M12 2L14.6 9.4L22 12L14.6 14.6L12 22L9.4 14.6L2 12L9.4 9.4Z" fill="#8AB4F8"/>
+    </g>
+  </g>
+  <g fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">
+    <text x="70.5" y="15.8" font-weight="500">Google Gemini</text>
+    <text x="132.0" y="15.8" font-weight="700">4</text>
+  </g>
+</svg>
